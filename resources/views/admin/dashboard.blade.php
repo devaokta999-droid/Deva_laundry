@@ -45,7 +45,7 @@
                 <p class="text-gray-600">Tambah, edit, atau hapus layanan laundry kamu.</p>
             </a>
 
-            <!--
+            
             <a href="{{ route('admin.blog.create') }}" class="bg-white shadow-lg rounded-xl p-6 hover:shadow-xl transition">
                 <h3 class="text-xl font-bold text-blue-600 mb-2">📰 Tambah Blog</h3>
                 <p class="text-gray-600">Bagikan artikel atau berita tentang Deva Laundry.</p>
@@ -55,7 +55,7 @@
                 <h3 class="text-xl font-bold text-blue-600 mb-2">💬 Tambah Testimoni</h3>
                 <p class="text-gray-600">Masukkan testimoni pelanggan yang puas.</p>
             </a>
-            -->
+            
         </div>
     </main>
 
